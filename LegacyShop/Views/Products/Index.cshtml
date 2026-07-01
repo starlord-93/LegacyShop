@@ -1,0 +1,15 @@
+@model IEnumerable<LegacyShop.Models.Product>
+@{ ViewBag.Title = "Catalogue"; }
+
+<h2>Product Catalogue</h2>
+<table class="table">
+    <tr><th>ID</th><th>Name</th><th>Price (INR)</th></tr>
+    @foreach (var p in Model)
+    {
+        <tr>
+            <td>@p.Id</td>
+            <td>@p.Name</td>
+            <td>@p.Price.ToString("N2")</td>
+        </tr>
+    }
+</table>
