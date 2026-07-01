@@ -1,6 +1,7 @@
 using System.Collections.Generic;
-using System.Web.Mvc;
 using LegacyShop.Models;
+using Microsoft.AspNetCore.Mvc;
+
 
 namespace LegacyShop.Controllers
 {
